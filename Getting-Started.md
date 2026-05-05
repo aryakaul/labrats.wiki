@@ -1,5 +1,3 @@
-# Getting Started
-
 By the end, you'll have `labrats` installed, hooked up to a free local AI model, 
 and reading fresh preprints for you.
 
