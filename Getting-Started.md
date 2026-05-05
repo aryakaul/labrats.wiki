@@ -10,7 +10,7 @@ and reading fresh preprints for you.
 There are three things to set up. We'll do them in this order:
 
 1. **Install `labrats`** — the tool itself.
-2. **Pick an "model"** — the LLM model that does the reading.
+2. **Pick a "model"** — the LLM model that does the reading.
 3. **Tell `labrats` what you care about** — a "profile" of topics.
 
 Then you press **Run**, wait a few minutes, and read a feed of papers
