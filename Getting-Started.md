@@ -26,9 +26,9 @@ Pick your operating system and follow the matching guide:
 
 | | OS | Guide |
 |---|---|---|
-| 🍎 | macOS | [Install on macOS](Install-on-macOS) |
-| 🪟 | Windows | [Install on Windows](Install-on-Windows) |
-| 🐧 | Linux | [Install on Linux](Install-on-Linux) |
+| 🍎 | macOS | [Install on macOS](Installing#install-on-macos) |
+| 🪟 | Windows | [Install on Windows](Installing#install-on-windows) |
+| 🐧 | Linux | [Install on Linux](Installing#install-on-linux) |
 
 When you're done, you should be able to type `labrats` in your
 Terminal and see a help message.
