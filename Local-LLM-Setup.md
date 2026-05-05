@@ -16,8 +16,6 @@ We'll use **[Ollama](https://ollama.com)** — the easiest way to run
 local models. It's free, open-source, and works on macOS, Windows,
 and Linux.
 
-> But we also support LiteLLM and LlamaBarn
-
 ---
 
 ## Part 1 — Install Ollama
