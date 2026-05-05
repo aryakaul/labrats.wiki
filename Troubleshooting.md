@@ -1,5 +1,3 @@
-# Troubleshooting
-
 Common issues and how to fix them. If you're stuck on something not
 listed here, please [open an issue](https://github.com/aryakaul/labrats/issues).
 
