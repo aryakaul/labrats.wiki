@@ -1,5 +1,3 @@
-# Your first digest
-
 You've installed `labrats` and picked an engine. Time to make it read
 some papers.
 
